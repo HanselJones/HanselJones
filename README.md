@@ -1,4 +1,8 @@
 ## Hi there 👋
+- I am Hansel Jones and I am currently working on ML engineering tasks.
+- I'm also on a cloud engineering learning path.
+- Fun fact: I am a big Marvel fan⚔😁
+- Feel free to reach out to me for any collaboration requests.😇
 
 <!--
 **HanselJones/HanselJones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
